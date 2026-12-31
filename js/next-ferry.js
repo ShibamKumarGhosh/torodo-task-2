@@ -20,7 +20,7 @@ function toMinutes(t) {
 function format(total) {
   var h = Math.floor(total / 60);
   var m = total % 60;
-  return h + ':' + m;
+ return (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m;
 }
 
 function nextAfter(list, nowMinutes) {
